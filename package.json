@@ -1,5 +1,5 @@
 {
-  "name": "playwright-demos",
+  "name": "user-flow-demos",
   "private": true,
   "scripts": {
     "record": "playwright test"

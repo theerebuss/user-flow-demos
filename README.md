@@ -1,4 +1,4 @@
-# Playwright Demos
+# User Flow Demos
 
 Separate repo to prepare user flow demos to validate work.
 
