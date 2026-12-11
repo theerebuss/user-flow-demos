@@ -2,7 +2,8 @@
   "name": "user-flow-demos",
   "private": true,
   "scripts": {
-    "record": "playwright test"
+    "record": "playwright test",
+    "setup": "./scripts/setup.sh"
   },
   "devDependencies": {
     "@playwright/test": "1.65.2"
